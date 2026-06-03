@@ -25,7 +25,7 @@ PyJWT==2.10.1
 
 # Integrations
 docker==7.1.0
-stripe==15.1.0
+stripe==15.2.0
 redis==7.4.0
 
 # System metrics (health API)
