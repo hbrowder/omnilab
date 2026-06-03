@@ -83,7 +83,7 @@ jobs:
         # Only upload from one Node version — both produce the same dist.
         # Pin to 22 (current LTS) so the artifact is stable as we adopt 24.
         if: matrix.node == '22'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: frontend-dist
           path: frontend/dist
